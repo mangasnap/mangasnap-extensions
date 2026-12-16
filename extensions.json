@@ -4,12 +4,12 @@
     {
       "id": "ehentai",
       "name": "E-Hentai",
-      "versionName": "1.9.4",
-      "bundleUrl": "https://github.com/mangasnap/mangasnap-extensions/releases/download/ehentai-v1.9.4/ehentai-1.9.4.msext",
-      "bundleSha256": "8dae4c30085cbfef4a4dc64de467300bb167a13cb3da81ad28fb5bedfa862e4a",
-      "bundleSizeBytes": 16157,
+      "versionName": "1.9.6",
+      "bundleUrl": "https://github.com/mangasnap/mangasnap-extensions/releases/download/ehentai-v1.9.6/ehentai-1.9.6.msext",
+      "bundleSha256": "6c70dac98b37acd9d56eff0e29fbba379ea96eee337f5d30e6a01ae6005225dc",
+      "bundleSizeBytes": 16158,
       "contractVersion": 1,
-      "minHostVersion": 1,
+      "minHostVersion": 4,
       "summary": "Galleries, search, favorites, the complete tag directory and downloads from e-hentai.org.",
       "sourceIds": [
         "ehentai"
